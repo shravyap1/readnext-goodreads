@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Local editor settings
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw and processed book datasets
+data/goodreads_books.csv
+data/goodreads_cleaned.csv
+data/goodreads_hidden_gems.csv
+data/goodreads_top_50_gems.csv
+data/evaluation_recommendations.csv
